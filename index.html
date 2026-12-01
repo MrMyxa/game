@@ -5,8 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quest Rewards - Задания и Награды</title>
     <link rel="stylesheet" href="style.css">
-    <script src="https://apis.google.com/js/api.js"></script>
-    <script src="https://accounts.google.com/gsi/client"></script>
 </head>
 <body>
     <div class="container">
@@ -61,15 +59,15 @@
             <div class="section">
                 <h2>🔗 Интеграция с Google Tasks</h2>
                 
-                <div id="google-setup" class="google-setup">
+                <div class="google-setup">
                     <div class="setup-info">
                         <p><strong>Как настроить:</strong></p>
                         <ol>
                             <li>Перейдите в <a href="https://console.cloud.google.com/" target="_blank">Google Cloud Console</a></li>
-                            <li>Создайте новый проект (или выберите существующий)</li>
-                            <li>Включите <strong>Google Tasks API</strong> в разделе "APIs & Services"</li>
-                            <li>Создайте OAuth 2.0 Client ID (тип: Web application)</li>
-                            <li>Добавьте этот домен в "Authorized JavaScript origins" (например: <code>https://вашusername.github.io</code>)</li>
+                            <li>Создайте новый проект</li>
+                            <li>Включите <strong>Google Tasks API</strong></li>
+                            <li>Создайте OAuth 2.0 Client ID (Web application)</li>
+                            <li>Добавьте домен в Authorized JavaScript origins</li>
                             <li>Скопируйте Client ID и вставьте ниже</li>
                         </ol>
                     </div>
@@ -98,36 +96,4 @@
             </div>
 
             <div id="google-tasks-section" class="section" style="display: none;">
-                <h2>📋 Списки задач Google</h2>
-                <div id="task-lists-container" class="task-lists-container"></div>
-                
-                <div id="google-tasks-list-section" style="display: none;">
-                    <h3 id="current-list-name"></h3>
-                    <div id="google-tasks-list" class="tasks-list"></div>
-                    
-                    <form id="add-google-task-form" class="form">
-                        <input type="text" id="google-task-title" placeholder="Новая задача в Google" required>
-                        <button type="submit" class="btn btn-primary">Добавить в Google</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-
-        <div class="stats">
-            <div class="stat-item">
-                <span class="stat-label">Выполнено заданий:</span>
-                <span id="completed-tasks">0</span>
-            </div>
-            <div class="stat-item">
-                <span class="stat-label">Куплено наград:</span>
-                <span id="purchased-rewards">0</span>
-            </div>
-        </div>
-    </div>
-
-    <div id="notification" class="notification"></div>
-
-    <script src="app.js"></script>
-    <script src="google-tasks.js"></script>
-</body>
-</html>
+                <h2>📋 Списки задач Google</h
