@@ -96,4 +96,36 @@
             </div>
 
             <div id="google-tasks-section" class="section" style="display: none;">
-                <h2>📋 Списки задач Google</h
+                <h2>📋 Списки задач Google</h2>
+                <div id="task-lists-container" class="task-lists-container"></div>
+                
+                <div id="google-tasks-list-section" style="display: none;">
+                    <h3 id="current-list-name"></h3>
+                    <div id="google-tasks-list" class="tasks-list"></div>
+                    
+                    <form id="add-google-task-form" class="form">
+                        <input type="text" id="google-task-title" placeholder="Новая задача в Google" required>
+                        <button type="submit" class="btn btn-primary">Добавить в Google</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">Выполнено заданий:</span>
+                <span id="completed-tasks">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Куплено наград:</span>
+                <span id="purchased-rewards">0</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="notification" class="notification"></div>
+
+    <script src="app.js"></script>
+    <script src="google-tasks.js"></script>
+</body>
+</html>
