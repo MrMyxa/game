@@ -37,14 +37,12 @@ header h1 {
 .balance {
     font-size: 1.8em;
     font-weight: bold;
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    justify-content: center;
     gap: 10px;
     background: rgba(255, 255, 255, 0.2);
     padding: 15px 30px;
     border-radius: 50px;
-    display: inline-flex;
     backdrop-filter: blur(10px);
 }
 
@@ -468,4 +466,26 @@ header h1 {
     }
 
     .form {
-        flex-direction:
+        flex-direction: column;
+    }
+
+    .form input {
+        min-width: 100%;
+    }
+
+    .task-item, .reward-item {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .stats {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .google-user-info {
+        flex-direction: column;
+        text-align: center;
+    }
+}
